@@ -1,4 +1,4 @@
-Welcome to the espeak-ng-jeditor wiki!
+[Welcome to the espeak-ng-jeditor wiki!](https://github.com/barionleg/espeak-ng-jeditor/wiki/Home/)
 
 
 
